@@ -4,11 +4,11 @@ mip cli 工具集成了页面创建、组件创建、mip页面调试、mip组件
 
 **常用命令**
 
-![mip-cli](./example/mip-cli.png)
+![mip-cli](https://raw.githubusercontent.com/mipengine/mip-cli/gh-pages/example/mip-cli.png)
 
 基本调试过程
 
-![mip-cli](./example/basic-process.png)
+![mip-cli](https://raw.githubusercontent.com/mipengine/mip-cli/gh-pages/example/basic-process.png)
 
 **安装**
 
