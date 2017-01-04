@@ -1,5 +1,3 @@
-调试mip网页
----
 
 1. 进入mip项目目录，使用`mip init`创建`mip.config`配置文件
 
