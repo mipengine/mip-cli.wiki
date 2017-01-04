@@ -1,5 +1,5 @@
 
-1. 进入mip项目目录，使用`mip init`创建`mip.config`配置文件
+1.进入mip项目目录，使用`mip init`创建`mip.config`配置文件
 
 ```
 # 进入到一个目录
@@ -7,7 +7,7 @@ $ cd mip-project
 $ mip init
 ```
 
-2. 新建一个mip网页
+2.新建一个mip网页
 
 ```
 $ mip add index.html
@@ -22,13 +22,13 @@ $ mip add index.html mip-img mip-video
 将载入`mip-img`和`mip-video`两个组件
 
 
-3. 编写mip网页代码
+3.编写mip网页代码
 
 在编写mip代码的时候需要注意符合mip网页规范，否则通不过mip校验程序，mip校验规则地址：
 
 https://www.mipengine.org/doc/2-tech/2-validate-mip.html
 
-4. 校验mip网页
+4.校验mip网页
 
 ```
 $ mip validate index.html
@@ -45,7 +45,7 @@ mip页面应该为`utf-8`编码，其他编码格式通不过校验，如果需�
 https://www.mipengine.org/validator/validate
 
 
-5. 调试mip网页
+5.调试mip网页
 进入到mip项目目录，启动`mip server`，然后访问`http://127.0.01:8000`进入调试页面。
 
 ```
