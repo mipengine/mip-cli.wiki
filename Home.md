@@ -41,7 +41,7 @@ https://github.com/mipengine/mip-cli/issues
 
 **相关文档**
 
-1. [调试mip网页](./debug-mip-page.md)
-2. [调试mip组件](./debug-mip-extensions.md)
-3. [调试mip网页](./debug-mip-page.md)
+1. [调试mip网页](./调试mip网页)
+2. [调试mip组件](./调试mip组件)
+3. [调试mip框架](./调试mip框架)
 
