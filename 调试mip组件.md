@@ -26,7 +26,7 @@ $ mip addelement mip-demo
 创建`mip-demo`组件，开始编写mip-demo组件代码以及`README.md`文件。
 
 **注意**
-`README.md`文件中必须包含组件示例代码，否则不会自动载入组件。
+`README.md`文件中必须包含组件示例代码，`mip server`不会自动生成组件使用代码。
 
 3.打开调试网页`http://127.0.0.1:8000/`会列出当前仓库中的组件，点击进入`mip-demo`组件预览。
 
@@ -34,7 +34,7 @@ $ mip addelement mip-demo
 
 在`mip-extensions`中修改组件代码保存后，`mip server`会自动刷新预览页面。
 
-4.组件提交到github仓库时需要进行校验，使用：
+4.组件提交到github仓库时需要进行校验，使用如下命令校验：
 
 ```
 $ mip validateelement mip-demo
@@ -42,7 +42,7 @@ $ mip validateelement mip-demo
 
 ![mip-etensions-validate](https://raw.githubusercontent.com/mipengine/mip-cli/gh-pages/example/mip-etensions-validate.png)
 
-校验组件，组件通过校验之后，提交到仓库.
+组件通过校验之后，提交到仓库.
 
 5.需要调试组件在mip网页中的引用情况，参考`调试项目中的mip组件`
 
