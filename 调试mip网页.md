@@ -46,6 +46,7 @@ https://www.mipengine.org/validator/validate
 
 
 5.调试mip网页
+
 进入到mip项目目录，启动`mip server`，然后访问`http://127.0.01:8000`进入调试页面。
 
 ```
