@@ -16,7 +16,7 @@ $ mip add index.html
 在新建网页的时候可以添加需要载入的mip组件，例如：
 
 ```
-$ mip add index.html mip-img mip-video
+$ mip add index.html mip-share mip-test
 ```
 
 将载入`mip-img`和`mip-video`两个组件
