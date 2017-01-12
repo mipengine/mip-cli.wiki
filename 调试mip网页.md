@@ -16,10 +16,10 @@ $ mip add index.html
 在新建网页的时候可以添加需要载入的mip组件，例如：
 
 ```
-$ mip add index.html mip-share mip-test
+$ mip add index.html mip-share mip-ad
 ```
 
-将载入`mip-img`和`mip-video`两个组件
+将自动引用`mip-share`和`mip-ad`两个组件依赖的js
 
 
 3.编写mip网页代码
