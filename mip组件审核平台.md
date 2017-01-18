@@ -29,3 +29,6 @@
 用户可以在`组件提交记录`页面查看组件版本审核历史。
 
 ![mip-extensions-audit-record](https://raw.githubusercontent.com/mipengine/mip-cli/gh-pages/example/mip-extensions-audit-record.png)
+
+在`我的组件`里面，已上线的组件可以复制`线上地址`到项目中
+
