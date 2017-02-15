@@ -30,5 +30,9 @@
 
 ![mip-extensions-audit-record](https://raw.githubusercontent.com/mipengine/mip-cli/gh-pages/example/mip-extensions-audit-record.png)
 
-在`我的组件`里面，已上线的组件可以复制`线上地址`到项目中
+在`我的组件`里面，已上线的组件可以复制`线上地址`到项目中，平台上的组件上线后地址如下：
+```
+https://mipcache.bdstatic.com/extensions/platform/v1/mip-{组件名}/mip-{组件名}.js
+```
+
 
