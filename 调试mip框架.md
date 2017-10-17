@@ -5,7 +5,7 @@
 
 ```
 $ git clone https://github.com/mipengine/mip.git
-$ cd mip && npm install
+$ cd mip && npm install && npm run dev
 ```
 
 2.配置项目中的`mip.config`，设置`mipDir`字段为mip主框架目录
