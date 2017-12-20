@@ -63,7 +63,7 @@ mip-demo.html代码如下:
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
     <title><!-- 标题 --></title>
-    <link rel="stylesheet" type="text/css" href="https://mipcache.bdstatic.com/static/v1/mip.css">
+    <link rel="stylesheet" type="text/css" href="https://c.mipcdn.com/static/v1/mip.css">
     <link rel="canonical" href="对应的原页面地址">
     <style mip-custom>
     /* 自定义样式 */
@@ -72,8 +72,8 @@ mip-demo.html代码如下:
 <body>
 <!-- 正文 -->
 <mip-demo></mip-demo>
-<script src="https://mipcache.bdstatic.com/static/v1/mip.js"></script>
-<script src="https://mipcache.bdstatic.com/static/v1/mip-demo/mip-demo.js"></script>
+<script src="https://c.mipcdn.com/static/v1/mip.js"></script>
+<script src="https://c.mipcdn.com/static/v1/mip-demo/mip-demo.js"></script>
 
 </body>
 </html>
