@@ -10,8 +10,13 @@
 1.`git clone`最新的mip-extensions仓库到本地，然后启动`mip server`
 
 ```
+# 克隆组件仓库到本地
 $ git clone https://github.com/mipengine/mip-extensions.git
-$ cd mip-extensions
+
+# 进入组件目录
+$ cd mip-extensions/src
+
+# 启动 server
 $ mip server
 ```
 
